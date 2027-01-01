@@ -1,0 +1,8 @@
+Thuc thi lenh nen: zip "C:/file_transfer/client.exe.zip" "C:/file_transfer/client.exe" > client_zip.log 2>&1
+Nen thanh cong
+Khoi dong client tren Windows, ket noi toi 192.168.100.201:8080
+Tep da ton tai.
+Gui 121474/121474 bytes tai offset 0
+Hoan tat gui tep, kich thuoc: 121474 bytes, thoi gian: 0.05 giay
+Da xoa tep zip tam thoi
+Client ket thuc.
